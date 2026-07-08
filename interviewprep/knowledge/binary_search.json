@@ -1,0 +1,14 @@
+{
+    "topic": "Binary Search",
+    "time_complexity": "O(log n)",
+    "space_complexity": "O(1)",
+    "related_problems": [
+        "Search Insert Position",
+        "Guess Number Higher or Lower"
+    ],
+    "interview_questions": [
+        "Why Binary Search works?",
+        "What are the prerequisites?",
+        "Why must the array be sorted?"
+    ]
+}

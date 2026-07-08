@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interviewprep"
+version = "0.1.0"
+description = "CLI tool that analyzes Python interview solutions"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Yaswanth" }
+]
+
+dependencies = []
+
+[tool.setuptools]
+packages = ["interviewprep"]
+
+[tool.setuptools.package-data]
+interviewprep = ["knowledge/*.json"]

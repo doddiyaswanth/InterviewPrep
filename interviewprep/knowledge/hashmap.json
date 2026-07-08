@@ -1,0 +1,18 @@
+{
+    "topic": "HashMap",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(n)",
+    "related_problems": [
+        "Contains Duplicate",
+        "Top K Frequent Elements",
+        "Group Anagrams",
+        "Longest Consecutive Sequence"
+    ],
+    "interview_questions": [
+        "Why did you choose a HashMap?",
+        "Can you solve this without extra space?",
+        "Why is lookup O(1)?",
+        "What happens during hash collisions?",
+        "What is the worst-case complexity?"
+    ]
+}

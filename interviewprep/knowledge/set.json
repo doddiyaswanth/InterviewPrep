@@ -1,0 +1,13 @@
+{
+    "topic":"Set",
+    "time_complexity":"O(n)",
+    "space_complexity":"O(n)",
+    "related_problems":[
+        "Contains Duplicate",
+        "Happy Number"
+    ],
+    "interview_questions":[
+        "Why Set instead of List?",
+        "What is average lookup complexity?"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "topic": "Two Pointers",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(1)",
+    "related_problems": [
+        "Two Sum II",
+        "Container With Most Water",
+        "Valid Palindrome"
+    ],
+    "interview_questions": [
+        "Why use two pointers?",
+        "When is two pointer better than nested loops?",
+        "Can this be solved using hashing?"
+    ]
+}

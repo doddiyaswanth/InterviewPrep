@@ -1,0 +1,15 @@
+{
+    "topic": "Recursion",
+    "time_complexity": "Depends on the algorithm",
+    "space_complexity": "Depends on recursion depth",
+    "related_problems": [
+        "Factorial",
+        "Fibonacci Number",
+        "Binary Tree Inorder Traversal"
+    ],
+    "interview_questions": [
+        "What is recursion?",
+        "What is the base case?",
+        "What happens without a base case?"
+    ]
+}
