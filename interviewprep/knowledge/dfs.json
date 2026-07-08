@@ -1,0 +1,18 @@
+{
+    "topic": "Depth First Search",
+    "time_complexity": "O(V + E)",
+    "space_complexity": "O(V)",
+    "related_problems": [
+        "Number of Islands",
+        "Clone Graph",
+        "Maximum Depth of Binary Tree",
+        "Path Sum"
+    ],
+    "interview_questions": [
+        "Why DFS instead of BFS?",
+        "What data structure supports DFS?",
+        "How is recursion used?",
+        "Can DFS detect cycles?",
+        "What is DFS complexity?"
+    ]
+}

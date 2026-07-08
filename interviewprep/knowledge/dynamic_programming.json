@@ -1,0 +1,18 @@
+{
+    "topic": "Dynamic Programming",
+    "time_complexity": "Depends on the recurrence",
+    "space_complexity": "Depends on the DP table",
+    "related_problems": [
+        "Climbing Stairs",
+        "House Robber",
+        "Coin Change",
+        "Longest Common Subsequence"
+    ],
+    "interview_questions": [
+        "Why Dynamic Programming?",
+        "How is it different from recursion?",
+        "What is memoization?",
+        "What is tabulation?",
+        "Can space be optimized?"
+    ]
+}

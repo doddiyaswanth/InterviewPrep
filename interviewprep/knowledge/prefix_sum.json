@@ -1,0 +1,18 @@
+{
+    "topic": "Prefix Sum",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(n)",
+    "related_problems": [
+        "Range Sum Query",
+        "Subarray Sum Equals K",
+        "Find Pivot Index",
+        "Continuous Subarray Sum"
+    ],
+    "interview_questions": [
+        "Why use Prefix Sum?",
+        "How is range sum calculated?",
+        "Why preprocess the array?",
+        "What is the preprocessing complexity?",
+        "Can this be optimized further?"
+    ]
+}

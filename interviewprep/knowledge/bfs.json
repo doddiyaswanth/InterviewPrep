@@ -1,0 +1,18 @@
+{
+    "topic": "Breadth First Search",
+    "time_complexity": "O(V + E)",
+    "space_complexity": "O(V)",
+    "related_problems": [
+        "Binary Tree Level Order Traversal",
+        "Rotting Oranges",
+        "Word Ladder",
+        "Shortest Path in Binary Matrix"
+    ],
+    "interview_questions": [
+        "Why BFS instead of DFS?",
+        "Why is Queue used?",
+        "How is shortest path guaranteed?",
+        "What is BFS complexity?",
+        "Can BFS be recursive?"
+    ]
+}

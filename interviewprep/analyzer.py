@@ -39,7 +39,11 @@ def analyze_file(filename):
 
     # Detect topics using detector.py
     analysis["topics"] = detect_topics(tree)
+
     analysis["estimated_time"] = estimate_time_complexity(tree)
+
     analysis["patterns"] = detect_patterns(tree)
+
+    return analysis
 
     return analysis

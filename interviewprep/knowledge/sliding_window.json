@@ -1,0 +1,18 @@
+{
+    "topic": "Sliding Window",
+    "time_complexity": "O(n)",
+    "space_complexity": "O(1)",
+    "related_problems": [
+        "Maximum Average Subarray I",
+        "Longest Substring Without Repeating Characters",
+        "Permutation in String",
+        "Minimum Size Subarray Sum"
+    ],
+    "interview_questions": [
+        "Why did you choose Sliding Window?",
+        "Can you solve this using nested loops?",
+        "How does the window expand and shrink?",
+        "When is Sliding Window applicable?",
+        "What is the overall complexity?"
+    ]
+}

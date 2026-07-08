@@ -5,11 +5,14 @@
     "related_problems": [
         "Two Sum II",
         "Container With Most Water",
-        "Valid Palindrome"
+        "Valid Palindrome",
+        "3Sum"
     ],
     "interview_questions": [
-        "Why use two pointers?",
-        "When is two pointer better than nested loops?",
-        "Can this be solved using hashing?"
+        "Why use Two Pointers instead of nested loops?",
+        "When is Two Pointer applicable?",
+        "Can hashing solve the same problem?",
+        "Why is this O(n)?",
+        "What happens if the array is unsorted?"
     ]
 }
