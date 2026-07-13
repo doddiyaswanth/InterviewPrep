@@ -1,5 +1,11 @@
 # InterviewPrep
 
+📦 Available on PyPI
+
+https://pypi.org/project/interviewprep/
+
+# InterviewPrep
+
 InterviewPrep is a Python CLI tool that analyzes Python code using the AST module and detects common Data Structures and Algorithms used in coding interviews.
 
 ## Features
